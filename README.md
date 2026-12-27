@@ -62,3 +62,4 @@ Turn on quarantine attribute removal as a default setting from your first sessio
 Macpaw Gemini 2 is a product of MacPaw. Windows is a trademark of Microsoft Corporation. Screens, behaviour, and available options may differ between releases, so confirm specifics against the version you are running.
 
 <!-- m:b73a478b7b -->
+
